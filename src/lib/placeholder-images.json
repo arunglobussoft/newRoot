@@ -1,0 +1,114 @@
+
+{
+  
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A modern workspace with a person working on a laptop, representing professional development.",
+      "imageUrl": "https://images.unsplash.com/photo-1722159475082-0a2331580de3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjB3b3Jrc3BhY2V8ZW58MHx8fHwxNzYwODYzMzM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional workspace"
+    },
+    {
+      "id": "dev-category",
+      "description": "Code on a screen, representing development courses.",
+      "imageUrl": "https://images.unsplash.com/photo-1529429612779-c8e40ef2f36d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb2RlJTIwc2NyZWVufGVufDB8fHx8fDE3NjA4MzM5Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code screen"
+    },
+    {
+      "id": "manual-category",
+      "description": "A checklist on a clipboard, representing manual testing.",
+      "imageUrl": "https://images.unsplash.com/photo-1692158961562-cb06d93fb63c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaGVja2xpc3QlMjBjbGlwYm9hcmR8ZW58MHx8fHwxNzYwODU5ODM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "checklist clipboard"
+    },
+    {
+      "id": "auto-category",
+      "description": "Robotic arms working on a production line, representing automation testing.",
+      "imageUrl": "https://images.unsplash.com/photo-1647427060118-4911c9821b82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb2JvdGljJTIwYXV0b21hdGlvbnxlbnwwfHx8fDE3NjA4NjMzMzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "robotic automation"
+    },
+    {
+      "id": "course-js-101",
+      "description": "JavaScript logo and code snippets.",
+      "imageUrl": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxqYXZhc2NyaXB0JTIwY29kZXxlbnwwfHx8fDE3NjA4MTgyMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "javascript code"
+    },
+    {
+      "id": "course-react-adv",
+      "description": "React logo with a complex component tree.",
+      "imageUrl": "https://images.unsplash.com/photo-1652147896498-aae326bcbfb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZWFjdCUyMGNvbXBvbmVudHN8ZW58MHx8fHwxNzYwODUyOTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "react components"
+    },
+    {
+      "id": "course-python-backend",
+      "description": "Python and Django logos with server icons.",
+      "imageUrl": "https://images.unsplash.com/photo-1655808677985-dd063df8f35b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxweXRob24lMjBiYWNrZW5kfGVufDB8fHx8MTc2MDg2MzMzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "python backend"
+    },
+    {
+      "id": "course-qa-fundamental",
+      "description": "Magnifying glass over a bug icon.",
+      "imageUrl": "https://images.unsplash.com/photo-1599583863916-e06c29087f51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxxdWFsaXR5JTIwYXNzdXJhbmNlfGVufDB8fHx8MTc2MDg2MzMzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "quality assurance"
+    },
+    {
+      "id": "course-test-planning",
+      "description": "A flowchart for test planning.",
+      "imageUrl": "https://images.unsplash.com/photo-1637000310020-fc920135682b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZXN0JTIwcGxhbnxlbnwwfHx8fDE3NjA4NjMzMzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "test plan"
+    },
+    {
+      "id": "course-selenium-mastery",
+      "description": "Selenium logo with browser icons.",
+      "imageUrl": "https://images.unsplash.com/photo-1576673195903-bb573ef5a755?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZWxlbml1bSUyMGF1dG9tYXRpb258ZW58MHx8fHwxNzYwODYzMzM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "selenium automation"
+    },
+    {
+      "id": "course-cypress-e2e",
+      "description": "Cypress logo with a visual of an end-to-end test flow.",
+      "imageUrl": "https://images.unsplash.com/photo-1754675943058-9573ea6733a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjeXByZXNzJTIwdGVzdHxlbnwwfHx8fDE3NjA4NjMzMzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cypress test"
+    },
+    {
+      "id": "course-api-testing",
+      "description": "Postman or API tool interface.",
+      "imageUrl": "https://images.unsplash.com/photo-1758522964711-d4a4cf837778?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcGklMjB0ZXN0aW5nfGVufDB8fHx8MTc2MDg2MzMzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "api testing"
+    },
+    {
+      "id": "user-avatar",
+      "description": "Avatar for a generic user.",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx1c2VyJTIwYXZhdGFyfGVufDB8fHx8MTc2MDgyMzMxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "user avatar"
+    },
+    {
+      "id": "about-us",
+      "description": "Diverse team collaborating in a modern office.",
+      "imageUrl": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaXZlcnNlJTIwdGVhbXxlbnwwfHx8fDE3NjA4NjM5OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diverse team"
+    },
+    {
+      "id": "team-member-1",
+      "description": "Portrait of the CEO.",
+      "imageUrl": "https://img.eselt.de/img/18686637_lPLdzAasdqsso7dZ/ad.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "team-member-2",
+      "description": "Portrait of the Lead Instructor.",
+      "imageUrl": "https://img.eselt.de/img/18686624_aXRmbMUyZehNt28r/ad.jpg",
+      "imageHint": "friendly instructor"
+    },
+    {
+      "id": "team-member-3",
+      "description": "Portrait of the Career Advisor.",
+      "imageUrl": "https://images.unsplash.com/photo-1752118464988-2914fb27d0f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBhZHZpc29yfGVufDB8fHx8MTc2MDg2ODk5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional advisor"
+    },
+    {
+      "id": "mission-vision",
+      "description": "A beautiful sunrise over a mountain range, symbolizing new opportunities and growth.",
+      "imageUrl": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb3VudGFpbiUyMHN1bnJpc2V8ZW58MHx8fHwxNzYxNDgzNzMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain sunrise"
+    }
+  ]
+}
